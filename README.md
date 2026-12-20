@@ -132,7 +132,7 @@ The page sends the full conversation to `/chat` on every message, because the mo
    pip install flask requests
    python server.py
    ```
-3. Open http://127.0.0.1:5000
+3. Open http://127.0.0.1:5001
 
 If your machine is short on memory, use a smaller model such as `qwen2.5:1.5b` and change `MODEL` in `server.py` (and `MODEL_LABEL` in `index.html`).
 
