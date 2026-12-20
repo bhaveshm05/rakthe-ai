@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+model.pt
+input.txt
+.DS_Store
+*.pages
