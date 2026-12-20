@@ -7,7 +7,16 @@ I wanted to understand what is actually inside an LLM, not just call one through
 1. **`scratch_gpt/`**: a character-level GPT (0.82M parameters) written in PyTorch and trained on Shakespeare. It shows how tokenization, self-attention, transformer blocks, training and sampling work.
 2. **`app/`**: a chat assistant with a streaming web interface, built with Flask and [Ollama](https://ollama.com), running `qwen2.5:3b` locally. Nothing you type leaves the machine.
 
-<!-- Add a screenshot or GIF of the chat app here, for example: ![Rakthe AI chat](docs/chat.png) -->
+![Rakthe AI chat](docs/chat1.png)
+
+<details>
+<summary>More screenshots</summary>
+
+![Chat example 2](docs/chat2.png)
+![Chat example 3](docs/chat3.png)
+![Chat example 4](docs/chat4.png)
+
+</details>
 
 ## An honest note on how the two parts relate
 
