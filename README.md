@@ -222,3 +222,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+---
+
+## 💖 Support & Sponsorship
+
+If you find this project helpful, consider supporting its development:
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/bhaveshm05)
+[![Support via Razorpay](https://img.shields.io/badge/Support-Razorpay%20(UPI%20%2F%20Cards)-02042B?style=for-the-badge&logo=razorpay)](https://rzp.io/rzp/4UMdPysh)
